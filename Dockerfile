@@ -1,4 +1,4 @@
-FROM judge-custom-compilers:latest AS production
+FROM mechaadi/judge-custom-compilers:latest AS production
 
 ENV JUDGE0_HOMEPAGE="https://judge0.com"
 LABEL homepage=$JUDGE0_HOMEPAGE
